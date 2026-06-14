@@ -1,0 +1,10 @@
+title       = "nasaimages"
+baseURL     = "https://nasaimages-cli.tamnd.com/"
+description = "A command line for nasaimages."
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/nasaimages-cli"
